@@ -8,12 +8,12 @@
  *
  */
 import * as React from 'react';
-import { ComponentHooks } from '../componentbase/componentbase';
+import { ComponentHooks } from '../componentbase/ComponentBase';
 import { KeyFilterType } from '../keyfilter';
 import { PassThroughOptions } from '../passthrough';
 import { TooltipPassThroughOptions } from '../tooltip/tooltip';
 import { TooltipOptions } from '../tooltip/tooltipoptions';
-import { PassThroughType } from '../utils/utils';
+import { PassThroughType } from '../utils/Utils';
 
 export declare type InputTextPassThroughType<T> = PassThroughType<T, InputTextPassThroughMethodOptions>;
 

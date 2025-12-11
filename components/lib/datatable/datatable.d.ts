@@ -10,12 +10,12 @@
 import * as React from 'react';
 import { Column, ColumnPassThroughOptions, ColumnProps } from '../column';
 import { ColumnGroupPassThroughOptions } from '../columngroup/columngroup';
-import { ComponentHooks } from '../componentbase/componentbase';
+import { ComponentHooks } from '../componentbase/ComponentBase';
 import { PaginatorPassThroughOptions, PaginatorTemplate } from '../paginator';
 import { PassThroughOptions } from '../passthrough';
 import { RowPassThroughOptions } from '../row/row';
 import { TooltipPassThroughOptions } from '../tooltip/tooltip';
-import { IconType, PassThroughType } from '../utils/utils';
+import { IconType, PassThroughType } from '../utils/Utils';
 import { VirtualScroller, VirtualScrollerPassThroughOptions, VirtualScrollerProps } from '../virtualscroller/virtualscroller';
 
 type DataTableHeaderTemplateType<TValue extends DataTableValueArray> = React.ReactNode | ((options: DataTableHeaderTemplateOptions<TValue>) => React.ReactNode);

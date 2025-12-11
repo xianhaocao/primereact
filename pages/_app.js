@@ -2,6 +2,7 @@ import { GTagManager } from '@/components/analytics/analytics';
 import AppContentContext from '@/components/layout/appcontentcontext';
 import Layout from '@/components/layout/layout';
 import { PrimeReactProvider } from '@/components/lib/api/PrimeReactContext';
+import { ThemeProvider } from '@/components/lib/themeswitch/ThemeSystem';
 import { switchTheme } from '@/components/utils/utils';
 import '@docsearch/css';
 import 'primeflex/primeflex.css';
@@ -59,8 +60,10 @@ export default function MyApp({ Component, pageProps }) {
     return (
         <AppContentContext.Provider value={appState}>
             <PrimeReactProvider value={primereactConfig}>
-                {isProduction && <GTagManager />}
-                <AppContent component={Component} pageProps={pageProps} />
+                <ThemeProvider>
+                    {isProduction && <GTagManager />}
+                    <AppContent component={Component} pageProps={pageProps} />
+                </ThemeProvider>
             </PrimeReactProvider>
         </AppContentContext.Provider>
     );

@@ -1,0 +1,107 @@
+/* Theme Switch Component Styles */
+.p-theme-switch {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 1rem;
+    background-color: var(--surface-card);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow-2);
+}
+
+.p-theme-switch-modes {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.p-theme-switch-mode-btn {
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--border-color);
+    background-color: var(--surface-button);
+    color: var(--text-color);
+    border-radius: var(--border-radius);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+
+.p-theme-switch-mode-btn:hover {
+    background-color: var(--surface-button-hover);
+    border-color: var(--primary-color);
+}
+
+.p-theme-switch-mode-btn.p-active {
+    background-color: var(--primary-color);
+    color: var(--primary-color-text);
+    border-color: var(--primary-color);
+}
+
+.p-theme-switch-custom {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+}
+
+.p-theme-switch-custom input {
+    flex: 1;
+    padding: 0.5rem;
+    border: 1px solid var(--border-color);
+    background-color: var(--surface-input);
+    color: var(--text-color);
+    border-radius: var(--border-radius);
+    font-size: 0.875rem;
+}
+
+/* CSS Variables for Theme System */
+:root {
+    /* Colors */
+    --primary-color: #3B82F6;
+    --primary-color-text: #FFFFFF;
+    --surface-0: #FFFFFF;
+    --surface-50: #F8FAFC;
+    --surface-100: #F1F5F9;
+    --surface-200: #E2E8F0;
+    --surface-300: #CBD5E1;
+    --surface-400: #94A3B8;
+    --surface-500: #64748B;
+    --surface-600: #475569;
+    --surface-700: #334155;
+    --surface-800: #1E293B;
+    --surface-900: #0F172A;
+    --surface-card: var(--surface-0);
+    --surface-button: var(--surface-0);
+    --surface-button-hover: var(--surface-50);
+    --surface-input: var(--surface-0);
+    --border-color: var(--surface-200);
+    --text-color: var(--surface-900);
+    --text-color-secondary: var(--surface-600);
+    --shadow-2: 0 2px 4px rgba(0, 0, 0, 0.1);
+    --border-radius: 0.375rem;
+}
+
+/* Dark Theme Variables */
+[data-theme="dark"] {
+    --primary-color: #60A5FA;
+    --primary-color-text: #FFFFFF;
+    --surface-0: #0F172A;
+    --surface-50: #1E293B;
+    --surface-100: #334155;
+    --surface-200: #475569;
+    --surface-300: #64748B;
+    --surface-400: #94A3B8;
+    --surface-500: #CBD5E1;
+    --surface-600: #E2E8F0;
+    --surface-700: #F1F5F9;
+    --surface-800: #F8FAFC;
+    --surface-900: #FFFFFF;
+    --surface-card: var(--surface-0);
+    --surface-button: var(--surface-100);
+    --surface-button-hover: var(--surface-200);
+    --surface-input: var(--surface-100);
+    --border-color: var(--surface-200);
+    --text-color: var(--surface-800);
+    --text-color-secondary: var(--surface-500);
+    --shadow-2: 0 2px 4px rgba(0, 0, 0, 0.3);
+    --border-radius: 0.375rem;
+}

@@ -11,12 +11,12 @@
 import * as React from 'react';
 import { FilterMatchMode } from '../api/api';
 import { CheckboxPassThroughOptions } from '../checkbox/checkbox';
-import { ComponentHooks } from '../componentbase/componentbase';
+import { ComponentHooks } from '../componentbase/ComponentBase';
 import { DataTablePassThroughOptions } from '../datatable/datatable';
 import { PassThroughOptions } from '../passthrough';
 import { RadioButtonPassThroughOptions } from '../radiobutton/radiobutton';
 import { TooltipOptions } from '../tooltip/tooltipoptions';
-import { IconType, PassThroughType } from '../utils/utils';
+import { IconType, PassThroughType } from '../utils/Utils';
 
 export declare type ColumnPassThroughType<T> = PassThroughType<T, ColumnPassThroughMethodOptions>;
 
