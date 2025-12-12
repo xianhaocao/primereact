@@ -47,6 +47,42 @@ export default function MyComponent() {
 
 PrimeReact has two theming modes; styled or unstyled.
 
+### Theme Switch Component
+
+PrimeReact now includes a Theme Switch component that allows users to toggle between light, dark, and custom themes. The theme system uses CSS variables for easy customization and supports persistence in localStorage.
+
+#### Basic Usage
+
+```javascript
+import { ThemeSwitch } from 'primereact/themeswitch';
+
+export default function MyApp() {
+    return (
+        <ThemeSwitch />
+    );
+}
+```
+
+#### Custom Themes
+
+You can register custom themes using the ThemeManager:
+
+```javascript
+import { ThemeManager } from 'primereact/themeswitch';
+
+const customTheme = {
+    name: 'custom',
+    label: 'Custom Theme',
+    variables: {
+        '--primary-color': '#ff9800',
+        '--background-color': '#fafafa',
+        '--text-color': '#212121'
+    }
+};
+
+ThemeManager.registerTheme(customTheme);
+```
+
 **Styled Mode**
 
 Styled mode is based on pre-skinned components with opinionated themes like Material, Bootstrap or PrimeOne themes. Theme is the required css file to be imported, visit the [Themes](https://primereact.org/theming) section for the complete list of available themes to choose from.
