@@ -1,0 +1,29 @@
+{
+    "name": "@primereact/themeswitch",
+    "version": "9.0.0",
+    "description": "Theme Switch Component for PrimeReact",
+    "main": "index.js",
+    "types": "themeswitch.d.ts",
+    "dependencies": {
+        "@primereact/api": "^9.0.0",
+        "@primereact/componentbase": "^9.0.0",
+        "@primereact/hooks": "^9.0.0",
+        "@primereact/utils": "^9.0.0"
+    },
+    "peerDependencies": {
+        "react": "^18.0.0",
+        "react-dom": "^18.0.0"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/primefaces/primereact.git"
+    },
+    "keywords": [
+        "primereact",
+        "theme",
+        "darkmode",
+        "lightmode"
+    ],
+    "author": "PrimeTek",
+    "license": "MIT"
+}
